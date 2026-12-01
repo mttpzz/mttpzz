@@ -34,7 +34,7 @@ I am an **AI Developer** specializing in LLM-based solutions, Generative AI fram
 ### 🔬 Projects
 - **[repomind](https://github.com/mttpzz/repomind):** Python multi-agent assistant that indexes source code and answers questions about it, with full LLM tracing.
 - **[chopthesong](https://github.com/mttpzz/chopthesong):** Streamlit app that breaks a song into its parts (genres, lyrics summary, samples, Spotify links), driven by a LangGraph pipeline on Groq.
-- **[pdf2qa](https://github.com/mttpzz/pdf2qa):** Python tool that generates question-answer datasets from PDFs using the Claude API, with balanced chunking and CSV export.
+- **[pdf2qa](https://github.com/mttpzz/pdf2qa):** Python tool that generates question-answer datasets (CSV) from PDFs using Claude, OpenAI, Gemini or any OpenAI-compatible server, with balanced chunking and a PDF merge tool. Also published as a skill on [Agensi](https://www.agensi.io/skills/pdf2qa).
 - **[nba-weekres-bot](https://github.com/mttpzz/nba-weekres-bot):** Weekly NBA recap bot on Telegram.
 - **[met-me](https://github.com/mttpzz/met-me):** LLM-powered Telegram bot with RAG and emotion detection.
 
